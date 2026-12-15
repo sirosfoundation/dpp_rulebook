@@ -1,0 +1,170 @@
+{
+  "format": "mso_mdoc",
+  "doctype": "urn:digitalpresspass.org:credential:dpp:v1",
+  "display": [
+    {
+      "locale": "en-US",
+      "name": "Digital Press Pass",
+      "description": "Digital Press Pass: professional journalist accreditation (non-qualified EAA, ISO/IEC 18013-5)",
+      "background_color": "#12573f",
+      "text_color": "#ecedf0"
+    }
+  ],
+  "claims": {
+    "urn:digitalpresspass.org:credential:dpp:v1": {
+      "authentic_source_name": {
+        "mandatory": true,
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Accredited by"
+          }
+        ]
+      },
+      "trust_anchor_url": {
+        "mandatory": true,
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Trust anchor"
+          }
+        ]
+      },
+      "issue_date": {
+        "mandatory": true,
+        "value_type": "full-date",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Issue date"
+          }
+        ]
+      },
+      "expiry_date": {
+        "mandatory": true,
+        "value_type": "full-date",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Expiry date"
+          }
+        ]
+      },
+      "document_number": {
+        "mandatory": true,
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Pass number"
+          }
+        ]
+      },
+      "given_name": {
+        "mandatory": true,
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Given name"
+          }
+        ]
+      },
+      "family_name": {
+        "mandatory": true,
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Family name"
+          }
+        ]
+      },
+      "email": {
+        "mandatory": true,
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Email"
+          }
+        ]
+      },
+      "display_name": {
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Byline"
+          }
+        ]
+      },
+      "portrait": {
+        "value_type": "bstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Photo"
+          }
+        ]
+      },
+      "role": {
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Role"
+          }
+        ]
+      },
+      "profile": {
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Profile"
+          }
+        ]
+      },
+      "organisation_name": {
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Organisation"
+          }
+        ]
+      },
+      "organisation_url": {
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Organisation website"
+          }
+        ]
+      },
+      "ssc": {
+        "mandatory": true,
+        "value_type": "bstr"
+      },
+      "psc": {
+        "value_type": "bstr"
+      }
+    },
+    "org.etsi.01947201.010101": {
+      "category": {
+        "mandatory": true,
+        "value_type": "tstr",
+        "display": [
+          {
+            "locale": "en-US",
+            "name": "Category"
+          }
+        ]
+      }
+    }
+  }
+}

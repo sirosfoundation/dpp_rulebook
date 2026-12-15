@@ -1,0 +1,4 @@
+attestation_los: iso_18045_moderate
+binding_type: key
+version: "1.0"
+rulebook_uri: https://github.com/sirosfoundation/dpp_rulebook
